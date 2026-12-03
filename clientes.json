@@ -7,7 +7,7 @@
     "cuota": 20,
     "fecha_proximo_cobro": "2026-12-27",
     "metodo_pago": "Bizum",
-    "notas": "Mes de prueba",
+    "notas": "",
     "estado": "activa",
     "creado": "2026-11-23T10:56:35.979Z",
     "motivo_suspension": null,
