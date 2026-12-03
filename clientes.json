@@ -12,5 +12,19 @@
     "creado": "2026-11-23T10:56:35.979Z",
     "motivo_suspension": null,
     "activo": true
+  },
+  {
+    "id": "chicodiezbarber",
+    "nombre": "Chico Diez Barber",
+    "dominio": "chicodiez.plgstudio.es",
+    "ciudad": "Alicante",
+    "cuota": 60,
+    "fecha_proximo_cobro": "2027-01-02",
+    "metodo_pago": "Bizum",
+    "notas": "Faltan 30 por pagar",
+    "motivo_suspension": null,
+    "estado": "activa",
+    "activo": true,
+    "creado": "2026-12-03T07:02:07.405Z"
   }
 ]
