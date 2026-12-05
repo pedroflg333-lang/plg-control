@@ -37,8 +37,8 @@
     "metodo_pago": "Bizum",
     "notas": "",
     "motivo_suspension": null,
-    "estado": "activa",
-    "activo": true,
+    "estado": "pendiente",
+    "activo": false,
     "creado": "2026-12-05T20:11:33.228Z"
   }
 ]
