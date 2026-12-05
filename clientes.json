@@ -18,7 +18,7 @@
     "nombre": "Chico Diez Barber",
     "dominio": "chicodiez.plgstudio.es",
     "ciudad": "Alicante",
-    "cuota": 60,
+    "cuota": 30,
     "fecha_proximo_cobro": "2027-01-02",
     "metodo_pago": "Bizum",
     "notas": "",
