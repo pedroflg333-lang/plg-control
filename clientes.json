@@ -11,7 +11,8 @@
     "estado": "activa",
     "creado": "2026-11-23T10:56:35.979Z",
     "motivo_suspension": null,
-    "activo": true
+    "activo": true,
+    "telefono": "656784858"
   },
   {
     "id": "chicodiezbarber",
