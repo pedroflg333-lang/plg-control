@@ -25,7 +25,8 @@
     "motivo_suspension": null,
     "estado": "activa",
     "activo": true,
-    "creado": "2026-12-03T07:02:07.405Z"
+    "creado": "2026-12-03T07:02:07.405Z",
+    "telefono": "640368083"
   },
   {
     "id": "thelions",
